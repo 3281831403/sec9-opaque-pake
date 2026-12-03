@@ -1,0 +1,43 @@
+"""Public interface for the sec9-opaque-pake exercise."""
+
+from .pake import (
+    ENVELOPE_LEN,
+    ERROR,
+    KEY_LEN,
+    MAX_PW,
+    MIN_PW,
+    NONCE_LEN,
+    P,
+    P_BYTES,
+    STAGES,
+    blind,
+    finalize,
+    make_envelope,
+    make_proof,
+    masking_key,
+    open_login_session,
+    parameters,
+    register,
+    verify_login,
+)
+
+__all__ = [
+    "ERROR",
+    "STAGES",
+    "P",
+    "P_BYTES",
+    "NONCE_LEN",
+    "ENVELOPE_LEN",
+    "KEY_LEN",
+    "MIN_PW",
+    "MAX_PW",
+    "parameters",
+    "blind",
+    "finalize",
+    "masking_key",
+    "make_envelope",
+    "make_proof",
+    "register",
+    "verify_login",
+    "open_login_session",
+]
